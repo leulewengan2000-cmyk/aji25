@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>RSVP Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        #stat {
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+
+        .hadir {
+            color: green;
+            font-weight: bold;
+        }
+
+        .tidak {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>📊 RSVP Dashboard</h2>
+    <div id="stat">Loading...</div>
+    <div id="list"></div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+        /* 🔥 PAKAI CONFIG YANG SAMA */
+        const firebaseConfig = {
+            apiKey: "API_KEY_KAMU",
+            authDomain: "PROJECT_ID.firebaseapp.com",
+            databaseURL: "https://PROJECT_ID.firebaseio.com",
+            projectId: "PROJECT_ID",
+            storageBucket: "PROJECT_ID.appspot.com",
+            messagingSenderId: "SENDER_ID",
+            appId: "APP_ID"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getDatabase(app);
+
+        const list = document.getElementById("list");
+        const stat = document.getElementById("stat");
+
+        const wishesRef = ref(db, "wishes");
+
+        onValue(wishesRef, snapshot => {
+
+            console.log("DATA ADA?", snapshot.exists());
+            console.log("ISI DATA:", snapshot.val());
+
+            let hadir = 0;
+            let tidak = 0;
+
+            list.innerHTML = "";
+
+            if (!snapshot.exists()) {
+                stat.textContent = "Belum ada data RSVP";
+                return;
+            }
+
+            snapshot.forEach(child => {
+                const d = child.val();
+
+                if (d.status === "Hadir") hadir++;
+                else tidak++;
+
+                const card = document.createElement("div");
+                card.className = "card";
+
+                card.innerHTML = `
+            <div>
+                <strong>${d.name || "-"}</strong>
+                <span class="${d.status === "Hadir" ? "hadir" : "tidak"}">
+                    (${d.status})
+                </span>
+            </div>
+            ${d.count ? `<div>Jumlah: ${d.count}</div>` : ""}
+            <div>${d.message || ""}</div>
+        `;
+
+                list.prepend(card);
+            });
+
+            stat.innerHTML = `
+        Hadir: ${hadir} |
+        Tidak Hadir: ${tidak} |
+        Total: ${hadir + tidak}
+    `;
+        });
+
+    </script>
+
+</body>
+
+</html>

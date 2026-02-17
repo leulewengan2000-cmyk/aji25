@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Pernikahan - Bella & Deni</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+
+
+</head>
+
+<body>
+
+
+
+    <!-- =====================
+     OVERLAY / COVER
+====================== -->
+    <div id="overlay">
+        <div class="curtain left"></div>
+        <div class="curtain right"></div>
+
+        <div class="content">
+            <!-- FOTO + BINGKAI -->
+            <div class="overlay-frame">
+
+            </div>
+
+            <!-- TEKS -->
+            <h3 class="animate-from-right"><i>
+                    <u>THE WEDDING OF</u>
+                </i></h3>
+
+            <h1 class="names animate-from-left">Bella & Deni</h1>
+
+            <p class="animate-from-bottom">Kepada Bapak/Ibu/Saudara/i</p>
+            <p class="animate-from-bottom"><i>*) Mohon maaf apabila ada kesalahan dalam penulisan nama/gelar</i></p>
+
+            <!-- BUTTON -->
+            <button id="openInvitation" class="animate-from-bottom">✉ Buka undangan</button>
+
+        </div>
+    </div>
+
+    <!-- =====================
+             KONTEN UTAMA
+        ====================== -->
+    <main id="main-content" style="display:none;">
+
+
+
+
+        <!-- HERO -->
+        <section class="hero">
+
+
+            <!-- BACKGROUND VIDEO -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="vidio8.mp4" type="video/mp4">
+                Browser Anda tidak mendukung video.
+            </video>
+
+            <!-- OVERLAY GELAP (OPSIONAL) -->
+            <div class="hero-overlay"></div>
+            <!-- KONTEN -->
+            <div class="vintage-frame">
+                <h2 class="scroll-animate top delay-1"><i><u>The Wedding of</u></i></h2>
+                <div class="frame-photo">
+                    <img src="beladandeni2.webp" alt="Bella & Deni">
+                </div>
+                <img src="bungadaun1-removebg-preview.png" alt="Bunga" class="frame-bunga-top" draggable="true">
+
+                <h1 class="names scroll-animate delay-2">Bella & Deni</h1>
+                <p class="scroll-animate delay-3">
+                    Kami akan melangsungkan acara pernikahan, dan kami ingin
+                    Anda menjadi bagian dari hari istimewa kami!
+                </p>
+                <p class="dates scroll-animate delay-4">31 · 12 · 2027</p>
+                <div class="countdown-wrapper scroll-animate delay-5">
+                    <div class="countdown">
+                        <div class="count-box">
+                            <span id="days">00</span>
+                            <small>Hari</small>
+                        </div>
+                        <div class="count-box">
+                            <span id="hours">00</span>
+                            <small>Jam</small>
+                        </div>
+                        <div class="count-box">
+                            <span id="minutes">00</span>
+                            <small>Menit</small>
+                        </div>
+                        <div class="count-box">
+                            <span id="seconds">00</span>
+                            <small>Detik</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calendar-btn scroll-animate">
+                    <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Acara+Pernikahan&dates=20260125T090000Z/20260125T120000Z&details=Acara+pernikahan+Mugi+dan+Pasangan&location=Lokasi+Acara"
+                        target="_blank">
+                        📅 Simpan ke Kalender
+                    </a>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- BINGKAI UTAMA SAMBUTAN -->
+        <section class="scene scene-1 sambutan">
+
+            <div class="sambutan-container">
+
+                <!-- SAMBUTAN -->
+                <h3 class="salam">
+                    Assalamu’alaikum Warahmatullahi Wabarakatuh
+                </h3>
+
+                <p class="doa">
+                    Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan.
+                    Ya Allah semoga ridho-Mu tercurah mengiringi pernikahan kami.
+                    <br>
+                    <br>
+                    “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan
+                    pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung
+                    dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa
+                    kasih dan sayang.”
+                </p>
+
+
+                <div class="qs">
+                    Q.S Ar-Rum : 21
+                </div>
+            </div>
+        </section>
+
+        <!-----------------------------------------PENGANTIN------------->
+
+        <section class="pengantin">
+            <div class="bg-video-ornament top"></div>
+            <div class="bg-video-ornament bottom"></div>
+            <!-- BACKGROUND VIDEO -->
+            <video class="bg-video" autoplay muted loop playsinline>
+
+                <source src="vidio7.mp4" type="video/mp4">
+                Browser Anda tidak mendukung video.
+            </video>
+
+            <!-- OVERLAY (BIAR TEKS TETAP TERBACA) -->
+            <div class="video-overlay"></div>
+
+            <div class="pengantin-container">
+                <!-- PENGANTIN WANITA -->
+                <div class="card-pengantin">
+                    <div class="foto-frame">
+                        <img src="beladandeni.webp" alt="Pengantin Wanita">
+                    </div>
+                    <img src="bungadaun1-removebg-preview.png" alt="Hiasan" class="hiasan-foto scroll-timbul">
+
+                    <h2 class="nama-sacramento">Putri Cantika Sara</h2>
+
+                    <p class="anak">Putri Pertama dari</p>
+
+                    <p class="orangtua">
+                        <strong>Bapak Abdul Rozak</strong><br>
+                        dan <strong>Ibu Adelia Marni</strong>
+                    </p>
+
+                    <a href="https://instagram.com/user_ig_wanita" class="ig-icon" target="_blank"
+                        rel="noopener noreferrer">
+                        <img src="logoig2.png" alt="Instagram">
+                    </a>
+
+                </div>
+                <div class="dan">&</div>
+
+                <!-- PENGANTIN PRIA -->
+                <div class="card-pengantin">
+                    <div class="foto-frame">
+                        <img src="beladandeni1.webp" alt="Pengantin Pria">
+                    </div>
+                    <img src="bungadaun1-removebg-preview.png" alt="Hiasan" class="hiasan-foto-card scroll-timbul-card">
+
+
+                    <h2 class="nama-sacramento">Putra Andika Pratama</h2>
+                    <p class="anak">Putra Pertama dari</p>
+
+                    <p class="orangtua">
+                        <strong>Bapak Deni Bastian</strong><br>
+                        dan <strong>Ibu Aisha Dania</strong>
+                    </p>
+
+                    <a href="https://instagram.com/user_ig_pria" class="ig-icon" target="_blank"
+                        rel="noopener noreferrer">
+                        <img src="logoig2.png" alt="Instagram">
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ===================== =====================================AKAD RESEPSI
+  <section class="akad-resepsi">
+
+    <! BACKGROUND VIDEO -->
+        <section class="scene scene-2 akad-resepsi">
+            <div class="bg-video-ornament top"></div>
+            <div class="bg-video-ornament bottom"></div>
+
+            <!-- BACKGROUND VIDEO -->
+            <div class="bg-video-wrap">
+                <video class="bg-video" autoplay muted loop playsinline>
+                    <source src="vidio7.mp4" type="video/mp4">
+                </video>
+
+                <div class="video1-overlay"></div>
+
+
+                <div class="event-wrapper">
+
+
+                    <!-- AKAD NIKAH -->
+                    <div class="event-frame">
+                        <h3 class="event-title">Akad Nikah</h3>
+
+                        <div class="event-date">
+                            <span class="day">Minggu</span>
+                            <span class="v-line"></span>
+                            <span class="date-number">28</span>
+                            <span class="v-line"></span>
+                            <span class="month">Desember</span>
+                        </div>
+
+                        <div class="event-year">2027</div>
+
+                        <div class="event-time">
+                            <span>🕘08:00 WIB</span>
+                        </div>
+
+                        <div class="event-location">
+                            <strong>Lokasi Acara</strong>
+                            <p>
+                                Menara 165<br>
+                                Jl. TB Simatupang<br>
+                                Jakarta Selatan
+                            </p>
+                        </div>
+
+                        <a href="https://maps.google.com/?q=Menara+165+Jakarta+Selatan" class="btn-map" target="_blank"
+                            rel="noopener noreferrer">
+                            Lihat Map
+                        </a>
+
+                    </div>
+
+                    <!-- RESEPSI -->
+                    <div class="event-frame">
+                        <h3 class="event-title">Resepsi</h3>
+
+                        <div class="event-date">
+                            <span class="day">Minggu</span>
+                            <span class="v-line"></span>
+                            <span class="date-number">28</span>
+                            <span class="v-line"></span>
+
+                            <span class="month">Desember</span>
+                        </div>
+
+                        <div class="event-year">2027</div>
+
+                        <div class="event-time">
+                            <span>🕘09:00 - 10:00 WIB </span>
+                        </div>
+
+                        <div class="event-location">
+                            <strong>Lokasi Acara</strong>
+                            <p>
+                                Menara 165<br>
+                                Jl. TB Simatupang<br>
+                                Jakarta Selatan
+                            </p>
+                        </div>
+
+                        <a href="https://maps.google.com/?q=Menara+165+Jakarta+Selatan" class="btn-map" target="_blank"
+                            rel="noopener noreferrer">
+                            Lihat Map
+                        </a>
+
+                    </div>
+
+                </div>
+        </section>
+
+        <!---------------------------------------------------------LOVE STORY SECTION------>
+        <!---------------------------------------------------------LOVE STORY SECTION------>
+        <section class="love-story-section floral-frame" id="loveStory">
+            <div class="love-frame">
+                <h2 class="love-title"><i>Love Story</i></h2>
+
+                <div class="timeline">
+                    <div class="timeline-line">
+                        <div class="timeline-progress"></div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">❤️</div>
+                        <div class="timeline-content">
+                            <img src="beladandeni.webp" alt="Love Story 1" class="love-photo">
+
+                            <h3>25 Agustus 2023</h3>
+                            <p>
+                                Berawal dari tempat pekerjaan Cianjur-2023, kami mengenal
+                                satu sama lain dan belum ada benih cinta kala itu, dan awalnya
+                                hanya sebatas teman kerja, biasa cinlok gitulah, dan akhirnya kebawa perasaan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">❤️</div>
+                        <div class="timeline-content">
+                            <img src="beladandeni.webp" alt="Love Story 1" class="love-photo">
+                            <h3>03 Juni 2024</h3>
+                            <p>
+                                Setelah beberapa tahun kemudian dan
+                                cukup mengenal satu sama lain, satu tahun kurang lebih
+                                kami menjalin hubungan. Akhirnya memutuskan melanjutkan ke
+                                hubungan lebih serius dan mempertemukan kedua keluarga.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item left">
+                        <div class="timeline-icon">❤️</div>
+                        <div class="timeline-content">
+                            <img src="beladandeni.webp" alt="Love Story 1" class="love-photo">
+                            <h3>29 Desember 2025</h3>
+                            <p>
+                                Kami melaksanakan akad terlebih dahulu dan mengubah status
+                                menjadi pasangan suami istri. yang Alamdulillah berjalan dengan lancar.
+                                semoga Allah SWT memberikan
+                                keberkahan pernikahan ini. <strong>Aamiin</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+
+
+
+        <!-------------------------------------------------------------
+   OUR GALLERY
+
+
+        ----------------------------------------------------------
+   OUR GALLERY
+===================== -->
+        <!-- ================== OUR GALLERY ================== -->
+        <div class="gallery-section floral-gallery">
+            <div class="gallery-frame">
+                <h2 class="gallery-title"><i>Our Gallery</i></h2>
+
+                <!-- GRID GALERI -->
+                <div class="gallery-grid">
+                    <img class="group-1" src="beladandeni.webp" onclick="openLightbox(0)">
+                    <img class="group-1" src="beladandeni1.webp" onclick="openLightbox(1)">
+                    <img class="group-2" src="beladandeni2.webp" onclick="openLightbox(2)">
+                    <img class="group-2" src="beladandeni3.webp" onclick="openLightbox(3)">
+                    <img class="group-3" src="beladandeni4.webp" onclick="openLightbox(4)">
+                    <img class="group-3" src="beladandeni1.webp" onclick="openLightbox(5)">
+                </div>
+
+
+                <!-- LIGHTBOX -->
+                <div class="lightbox" id="lightbox">
+                    <div class="counter" id="counter">1 / 6</div>
+
+                    <!-- CONTROLS -->
+                    <div class="lightbox-controls">
+                        <button onclick="zoomImage()">🔍</button>
+                        <button onclick="toggleShare()">⤴</button>
+                        <button onclick="closeLightbox()">✕</button>
+
+                        <div class="share-menu" id="shareMenu">
+                            <img src="logo.ig.png" onclick="share('ig')">
+                            <img src="logo.fb.png" onclick="share('fb')">
+                            <img src="logo.wa.png" onclick="share('wa')">
+                        </div>
+                    </div>
+
+                    <button class="nav left" onclick="changeSlide(-1)">‹</button>
+                    <img id="lightbox-img" onclick="resetZoom()">
+                    <button class="nav right" onclick="changeSlide(1)">›</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tombol GIFS -->
+        <!-- GIFS UNDANGAN -->
+        <section class="wedding-gifts">
+            <div class="gifts-box">
+                <h2><i>Wedding Gifts</i></h2>
+                <br>
+
+                <p class="gifts-text">
+                    Doa Restu Anda merupakan karunia yang sangat berarti bagi kami.
+                    Dan jika memberi adalah ungkapan tanda kasih Anda,
+                    Anda dapat memberi kado secara cashless.
+                </p>
+
+                <!-- Tombol -->
+                <div class="gifts-actions">
+                    <a href="#info-kirim" class="gift-btn" id="btn-gift">
+                        <span class="icon">🎁</span>
+                        Lihat Info Pengiriman
+                    </a>
+                </div>
+
+
+                <!-- Section Info Pengirim -->
+                <section id="info-kirim" class="gift-info">💬
+                    <h3>Info Pengiriman</h3>
+
+                    <!-- ALAMAT -->
+                    <div class="address-box">
+                        <strong>Bella Saputri</strong>
+                        <p>
+                            Jl. Pangkalan 2 No.230, RT.004/RW.002,<br>
+                            Cikiwul, Kec. Bantar Gebang,<br>
+                            Kota Bks, Jawa Barat 17152
+                        </p>
+                        <div class="copy-line">
+                            <span>📱 6285892530618</span>
+                            <button onclick="copyWa('6285892530618')">Salin</button>
+                        </div>
+                    </div>
+
+                    <!-- BCA -->
+                    <div class="bank-card">
+                        <img src="bca.png" class="bank-photo" alt="BCA">
+                        <img src="chip-atm-undangan.png" class="bank-chip" alt="Chip ATM">
+
+                        <div class="bank-info">
+                            <div class="bank-name">Bella Saputri</div>
+                            <div class="bank-number">5680 6286 65</div>
+                        </div>
+
+                        <!-- Tombol salin elegan -->
+                        <button class="copy-btn" onclick="copyText('5680628665')" title="Salin Nomor">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#fff"
+                                viewBox="0 0 24 24">
+                                <path d="M19 21H9c-1.1 0-2-.9-2-2V7h2v12h10v2zm2-16H7c-1.1 0-2 .9-2 2v12h2V7h14V3z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- BRI -->
+                    <div class="bank-card">
+                        <img src="Logo-bni.png" class="bank-photo" alt="BRI">
+                        <img src="chip-atm-undangan.png" class="bank-chip" alt="Chip ATM">
+
+                        <div class="bank-info">
+                            <div class="bank-name">Bella Saputri</div>
+                            <div class="bank-number">1234 5678 9012</div>
+                        </div>
+
+                        <button class="copy-btn" onclick="copyText('123456789012')" title="Salin Nomor">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#fff"
+                                viewBox="0 0 24 24">
+                                <path d="M19 21H9c-1.1 0-2-.9-2-2V7h2v12h10v2zm2-16H7c-1.1 0-2 .9-2 2v12h2V7h14V3z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Mandiri -->
+                    <div class="bank-card">
+                        <img src="Logo-BRI.png" class="bank-photo" alt="Mandiri">
+                        <img src="chip-atm-undangan.png" class="bank-chip" alt="Chip ATM">
+
+                        <div class="bank-info">
+                            <div class="bank-name">Bella Saputri</div>
+                            <div class="bank-number">1267 4554 330</div>
+                        </div>
+
+                        <button class="copy-btn" onclick="copyText('12674554330')" title="Salin Nomor">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#fff"
+                                viewBox="0 0 24 24">
+                                <path d="M19 21H9c-1.1 0-2-.9-2-2V7h2v12h10v2zm2-16H7c-1.1 0-2 .9-2 2v12h2V7h14V3z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                </section>
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <!-- RSVP --><!-- RSVP --><!-- RSVP --><!-- RSVP --><!-- RSVP -->
+        <section class="rsvp-section">
+            <div class="RSVP">
+                <h2><i>Ucapan & RSVP</i></h2>
+
+                <div class="wish-trigger">
+                    <button id="wishBtn">💌</button>
+                </div>
+
+                <form id="rsvpForm" class="rsvp-form hidden">
+
+                    <div class="field">
+                        <input type="text" id="guestName" placeholder="Nama">
+                    </div>
+
+                    <!-- KONFIRMASI -->
+                    <div class="field">
+                        <div class="dropdown-header" id="attendanceHeader">
+                            <span id="attendanceText">Konfirmasi Kehadiran</span>
+                        </div>
+
+                        <div class="dropdown-body hidden" id="attendanceOptions">
+                            <div class="radio" data-value="Hadir">Hadir</div>
+                            <div class="radio" data-value="Tidak Hadir">Tidak Hadir</div>
+
+                            <!-- JUMLAH ORANG -->
+                            <div class="guest-count hidden" id="guestCount">
+                                <div class="count" data-count="1">1 Orang</div>
+                                <div class="count" data-count="2">2 Orang</div>
+                                <div class="count" data-count="3">3 Orang</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <textarea id="message" placeholder="Tulis ucapan..."></textarea>
+                        <small><span id="wordCount">0</span>/500</small>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Kirim</button>
+
+                    <!-- HASIL UCAPAN -->
+                    <div class="wish-list-container hidden"></div>
+
+                </form>
+            </div>
+        </section>
+        <div></div>
+        <form id="myForm">
+        </form>
+
+        <script>
+            document.getElementById("myForm").addEventListener("submit", function (e) {
+                const nama = document.getElementById("nama");
+                const error = document.getElementById("errorNama");
+
+                if (nama.value.trim() === "") {
+                    e.preventDefault();
+                    error.style.display = "block";
+                    nama.focus();
+                } else {
+                    error.style.display = "none";
+                }
+            });
+        </script>
+
+        <!-- FIREBASE -->
+        <script type="module">
+            /* ================= FIREBASE ================= */
+            import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+            import {
+                getDatabase,
+                ref,
+                push,
+                onChildAdded,
+                serverTimestamp
+            } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+            /* ================= CONFIG ================= */
+            const firebaseConfig = {
+                apiKey: "AIzaSyAVALW7Mnkp3EfJarpdbT3cHGM-ruiiciM",
+                authDomain: "rsvp-undangan-5938f.firebaseapp.com",
+                databaseURL: "https://rsvp-undangan-5938f-default-rtdb.asia-southeast1.firebasedatabase.app",
+                projectId: "rsvp-undangan-5938f",
+                storageBucket: "rsvp-undangan-5938f.firebasestorage.app",
+                messagingSenderId: "656765987741",
+                appId: "1:656765987741:web:7aa9834a7b3464ba33dd74"
+            };
+
+            /* ================= INIT ================= */
+            const app = initializeApp(firebaseConfig);
+            const db = getDatabase(app);
+            const wishesRef = ref(db, "wishes");
+
+            /* ================= SUBMIT ================= */
+            const form = document.getElementById("rsvpForm");
+            const submitBtn = form.querySelector(".submit-btn");
+
+            form.addEventListener("submit", async (e) => {
+                e.preventDefault();
+
+                console.log("🚀 SUBMIT DIKLIK");
+
+                if (!guestName.value.trim()) return alert("Isi nama");
+                if (!status) return alert("Pilih kehadiran");
+                if (status === "Hadir" && !selectedCount) return alert("Pilih jumlah orang");
+                if (!message.value.trim()) return alert("Isi ucapan");
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = "Mengirim...";
+
+                try {
+                    await push(wishesRef, {
+                        name: guestName.value.trim(),
+                        status,
+                        count: selectedCount || "",
+                        message: message.value.trim(),
+                        timestamp: serverTimestamp()
+                    });
+
+                    console.log("✅ DATA MASUK FIREBASE");
+
+                    submitBtn.textContent = "Terkirim ✓";
+                    form.reset();
+
+                } catch (err) {
+                    console.error("❌ ERROR:", err);
+                    alert("Gagal mengirim RSVP");
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = "Kirim";
+                }
+            });
+
+            /* ================= LIST REALTIME ================= */
+            onChildAdded(wishesRef, (snapshot) => {
+                const data = snapshot.val();
+                if (!data) return;
+
+                const ts =
+                    typeof data.timestamp === "number"
+                        ? data.timestamp
+                        : Date.now();
+
+                const icon = data.status === "Hadir" ? "✓" : "✕";
+
+                const item = document.createElement("div");
+                item.className = "wish-item";
+                item.dataset.ts = ts;
+
+                item.innerHTML = `
+        <div class="wish-header">💌 <strong>${data.name}</strong> ${icon}</div>
+        ${data.count ? `<div class="wish-count">(${data.count})</div>` : ""}
+        <div class="wish-message">${data.message}</div>
+        <div class="wish-time">${timeAgo(ts)}</div>
+    `;
+
+                wishContainer.classList.remove("hidden");
+                wishContainer.prepend(item); // 🔥 LANGSUNG MUNCUL
+            });
+
+        </script>
+        <!---- PENUTUP--> <!-- PENUTUP--> <!-- PENUTUP--> <!-- PENUTUP--> <!-- PENUTUP-->
+
+        <!-- PENUTUP--> <!-- PENUTUP -->
+
+        <!-- SECTION PENUTUP -->
+        <section id="closing">
+            <div class="closing-overlay"></div>
+
+            <div class="closing-content">
+                <!-- Bingkai Foto -->
+
+                <!-- Teks Penutup -->
+                <h2>Terima Kasih</h2>
+                <p>
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami
+                    apabila Bapak/Ibu/Saudara/i berkenan hadir dan
+                    memberikan doa restu.
+                    <br>
+                    <br>
+                    <b>Wassalamu’alaikum warahmatullahi wabarakatuh</b>
+                    <br>
+                    <br>
+                    Kami Yang Berbahagia
+                </p>
+                <br>
+                <h3>Bella & Deni</h3>
+            </div>
+            <!-- Teks Bella & Deni di tengah frame -->
+            <div class="closing-name">
+                B & D
+            </div>
+
+            <!-- BOTTOM MENU / IKLAN PENUTUP -->
+            <!-- BOTTOM ADS -->
+            <div class="bottom-ads" id="bottomAds">
+                <div class="ads-content">
+
+                    <!-- KANAN : TEKS + LOGO -->
+                    <div class="ads-brand">
+                        <span>By Design</span>
+
+                        <!-- LOGO KLIKABLE -->
+                        <a href="https://instagram.com/masdigital" target="_blank" class="brand-logo">
+                            <img src="logomd.png" alt="MasDigital">
+                        </a>
+
+                        <!-- TEKS TIDAK KLIK -->
+                        <strong>MasDigital</strong>
+                    </div>
+
+
+
+                    <!-- POJOK KANAN : SOSIAL -->
+                    <div class="ads-social">
+                        <a href="https://instagram.com/username" target="_blank">
+                            <img src="logo.ig.png" alt="Instagram">
+                        </a>
+                        <a href="https://wa.me/6285892530618" target="_blank">
+                            <img src="logo.wa.png" alt="WhatsApp">
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <!-- AUDIO -->
+    <!-- Audio -->
+    <!-- Audio -->
+    <audio id="music" loop autoplay>
+        <source src="aji.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Vinyl record sebagai tombol musik -->
+    <img src="musik.vr.png" alt="Vinyl Record" id="vinyl" class="music-toggle spin">
+
+    </div>
+
+    </div>
+    </div>
+
+    </div>
+    </div>
+
+    <!-- JS UTAMA (punya kamu) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
